@@ -3,7 +3,7 @@
 
 package:
   name: r-cmprskcoxmsm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9366d41e7f23cb753bcd8ef0aa579be7994be9d7d891a19db888818df7b727e0
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
